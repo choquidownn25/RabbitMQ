@@ -1,0 +1,12 @@
+server:
+  port: 8089
+
+spring:
+  application:
+    name: demo-rabbit
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
